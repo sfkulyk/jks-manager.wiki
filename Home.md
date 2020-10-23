@@ -12,3 +12,4 @@ keytool from JDK should be available
 standard gnu tools like grep
 
 It should work fine under bash, ksh, zsh and possibly all posix shells.
+![](https://repository-images.githubusercontent.com/294536148/f3d60080-1599-11eb-9efb-5d0908bb6e74)
