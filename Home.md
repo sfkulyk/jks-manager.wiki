@@ -7,6 +7,8 @@ Small tool written in GNU shell to manage keystore and truststore files.
 * Allows to use common commands like delete, rename, view certificate details
 * Supports dual-tab view with possibility of copy and compare commands between two keystores in friendly panel mode
 
+Check video demo: https://asciinema.org/a/SORBcJ1hndJ9QluGa5FVnoPHl
+
 Requirements:
 **keytool** from java should be available
 **openssl** console tool used to import certificate from web site.
