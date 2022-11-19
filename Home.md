@@ -1,9 +1,9 @@
-Java keystore manager
+JSK keystore manager
 Author: Sergii Kulyk aka Saboteur
 
 Small tool written in GNU shell to manage keystore and truststore files.
 
-* Browse keystore files (both of java keystores .jks and open format .p12) in Linux console.
+* Browse keystore files (both of java keystores JSK and open format P12) in Linux console.
 * Allows to use common commands like delete, rename, view certificate details
 * Supports dual-tab view with possibility of copy and compare commands between two keystores in friendly panel mode
 
